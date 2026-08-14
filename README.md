@@ -44,4 +44,4 @@ correlation does not imply causation.
 
 ## Project Notebook
 
-The complete analysis is available in `miniproject.ipynb`.
+The complete analysis is available in `students_habit_exam.ipynb`.
