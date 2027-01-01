@@ -11,3 +11,4 @@ A collection of my data analytics practice projects using Excel, SQL, Power BI a
 | 5 | [Student Habits & Exam Scores](./05-student-exam-performance) | Python, pandas, Seaborn | Study hours had the strongest correlation with exam score (r = 0.83) |
 | 6 | [Customer Segmentation](./06-customer-segmentation) | Python, scikit-learn | RFM analysis and K-Means grouping customers into 4 segments |
 | 7 | [Sales Forecasting](./07-predictive-analytics) | Python, scikit-learn | Linear regression baseline on 60 months of synthetic sales; test R² of -1.02 shows it needs a seasonal model |
+| 8 | [Online Retail II Data Cleaning](./data_cleaning_mini_project) | Python, pandas | Investigates duplicates, missing values and unusual transactions in 1M+ retail records |
